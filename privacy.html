@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Gizlilik Politikası | Tertil Vakit</title>
+  <meta name="description" content="Tertil Vakit (Tertil Namaz Vakitleri) iOS ve watchOS uygulaması için Gizlilik Politikası. Konum, kamera, yerel bildirimler ve anonim tanılama verilerinin işlenmesi hakkında bilgilendirme.">
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Ana içeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <img src="assets/app-icon.png" alt="Tertil Vakit uygulama simgesi" class="brand-icon" width="38" height="38">
+        <span>Tertil Vakit</span>
+      </a>
+      <nav aria-label="Ana gezinme">
+        <ul class="nav-list">
+          <li><a href="/#ozellikler" class="nav-link">Özellikler</a></li>
+          <li><a href="/#metotlar" class="nav-link">Hesaplama</a></li>
+          <li><a href="/privacy" class="nav-link" aria-current="page">Gizlilik Politikası</a></li>
+          <li><a href="/#iletisim" class="nav-link">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1" class="prose-wrapper">
+    <div class="container">
+      <div class="prose-card">
+        <div class="prose-header">
+          <div>
+            <h1>Gizlilik Politikası</h1>
+            <p>Son güncelleme: <time datetime="2026-12-12">12 Aralık 2026</time></p>
+          </div>
+          <div class="lang-switch" role="group" aria-label="Dil seçimi / Language selection">
+            <button type="button" class="lang-btn" data-lang="tr" aria-pressed="true">Türkçe</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">English</button>
+          </div>
+        </div>
+
+        <!-- TURKISH CONTENT -->
+        <div id="policy-tr" lang="tr">
+          <div class="summary-grid">
+            <div class="summary-item">
+              <strong>Konum Yalnızca Cihazda</strong>
+              <span>GPS koordinatlarınız hiçbir sunucuya gönderilmez ve depolanmaz.</span>
+            </div>
+            <div class="summary-item">
+              <strong>Reklam ve Takip Yok</strong>
+              <span>Üçüncü taraf reklam ağı, IDFA takibi veya veri satışı yapılmaz.</span>
+            </div>
+            <div class="summary-item">
+              <strong>Kamera Kaydı Yok</strong>
+              <span>Kamera yalnızca AR Kıble pusulası sırasında anlık görüntü için kullanılır.</span>
+            </div>
+          </div>
+
+          <h2>1. Genel Bakış</h2>
+          <p>
+            <strong>Tertil Vakit</strong> (Tertil Namaz Vakitleri) iOS ve watchOS uygulaması, kullanıcı gizliliğini temel ilke olarak benimser. Uygulamayı kullanmak için hesap oluşturmanız veya ad, e-posta, telefon numarası gibi doğrudan kimliğinizi belirleyen kişisel veriler paylaşmanız gerekmez.
+          </p>
+
+          <h2>2. Konum Verileri</h2>
+          <p>
+            Namaz vakitlerini ve Kâbe (Kıble) yönünü bulunduğunuz yere göre doğru hesaplayabilmek için uygulama sizden yalnızca kullanım sırasında konum izni (<code>NSLocationWhenInUseUsageDescription</code>) isteyebilir veya dilerseniz il/ilçe kataloğundan manuel konum seçmenize imkân tanır.
+          </p>
+          <ul>
+            <li>Konum koordinatlarınız yalnızca cihazınız üzerinde astronomik hesaplamalar için işlenir.</li>
+            <li>Hassas GPS konumunuz geliştirici sunucularına veya üçüncü taraf analitik servislerine <strong>gönderilmez</strong>.</li>
+            <li>Seçtiğiniz şehir/konum tercihi ve hesaplama ayarları, Widget ve Apple Watch eşitlemesi için yalnızca cihazınızdaki yerel depolamada (App Group / UserDefaults) saklanır.</li>
+          </ul>
+
+          <h2>3. Kamera İzni (AR Kıble Pusulası)</h2>
+          <p>
+            Artırılmış Gerçeklik (AR) Kıble pusulası özelliğini kullanmayı tercih ettiğinizde, Kâbe yönünü gerçek dünya görüntüsü üzerinde gösterebilmek için kamera izni (<code>NSCameraUsageDescription</code>) talep edilir.
+          </p>
+          <ul>
+            <li>Kamera görüntüsü yalnızca anlık olarak ekrana yansıtılır.</li>
+            <li>Hiçbir fotoğraf veya video kaydedilmez, analiz edilmez ve cihaz dışına aktarılmaz.</li>
+          </ul>
+
+          <h2>4. Bildirimler ve Canlı Vakit Etkinliği</h2>
+          <p>
+            Vakit giriş bildirimleri, erken uyarılar (15, 30 veya 45 dakika) ve Kilit Ekranı / Dynamic Island üzerinde gösterilen Canlı Vakit Etkinliği tamamen cihazınız üzerinde yerel olarak planlanır ve yönetilir. Uzaktan anlık bildirim (push notification) sunucusu kullanılmaz.
+          </p>
+
+          <h2>5. Analitik, Hata Takibi ve Uzaktan Yapılandırma</h2>
+          <p>
+            Uygulamanın kararlılığını, performansını ve içerik doğruluğunu sürdürebilmek amacıyla Google Firebase altyapısı (<strong>Firebase Analytics</strong>, <strong>Firebase Crashlytics</strong> ve <strong>Firebase Remote Config</strong>) kullanılır:
+          </p>
+          <ul>
+            <li><strong>Firebase Analytics:</strong> Hangi özelliklerin kullanıldığını (ör. tema seçimi, hesaplama metodu, ekran görüntülemeleri) anonim ve toplu istatistikler halinde anlamamıza yardımcı olur. Kimliğinizi belirleyen bilgiler veya hassas konum koordinatları toplanmaz.</li>
+            <li><strong>Firebase Crashlytics:</strong> Uygulama çökmelerini ve operasyonel anomalileri (ör. bildirim planlama veya ses kaynağı yükleme hataları) teknik tanılama kayıtlarıyla tespit ederek hataları gidermemizi sağlar.</li>
+            <li><strong>Firebase Remote Config:</strong> İl/ilçe kataloğu güncellemeleri, günlük hikmet içerikleri, sürüm uyumluluk kontrolü ve bilgilendirme duyurularını sunmak için kullanılır. İnternet bağlantısı olmadığında uygulama çevrimdışı varsayılanlarla kesintisiz çalışmaya devam eder.</li>
+          </ul>
+
+          <h2>6. Bulgu Bildirimi ve İletişim</h2>
+          <p>
+            Ayarlar bölümündeki <em>Bulgu Bildirimi</em> üzerinden bize ulaşmak istediğinizde, cihazınızdaki yerel e-posta uygulaması açılır. Göndermeyi onayladığınız e-postada; yazdığınız açıklamaya ek olarak, sorunu çözmemize yardımcı olacak cihaz modeli, iOS sürümü ve seçili hesaplama metodu gibi teknik tanılama bilgileri yer alabilir. E-posta gönderip göndermemek tamamen sizin onayınıza bağlıdır.
+          </p>
+
+          <h2>7. Reklam ve Üçüncü Taraf Paylaşımı</h2>
+          <p>
+            Tertil Vakit reklam içermez. Kullanıcı verileri reklam ağlarıyla paylaşılmaz, satılmaz veya kiralanmaz.
+          </p>
+
+          <h2>8. Çocukların Gizliliği</h2>
+          <p>
+            Uygulama her yaştan kullanıcıya uygundur ve 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz.
+          </p>
+
+          <h2>9. Değişiklikler ve İletişim</h2>
+          <p>
+            Bu Gizlilik Politikası zaman zaman güncellenebilir. Güncellemeler bu sayfada yeni yürürlük tarihi ile yayımlanır. Gizlilik politikamızla ilgili her türlü soru veya talebiniz için bizimle iletişime geçebilirsiniz:
+          </p>
+          <p>
+            E-posta: <a href="mailto:tertilkuran@gmail.com">tertilkuran@gmail.com</a>
+          </p>
+        </div>
+
+        <!-- ENGLISH CONTENT -->
+        <div id="policy-en" lang="en" hidden>
+          <div class="summary-grid">
+            <div class="summary-item">
+              <strong>On-Device Location</strong>
+              <span>Your GPS coordinates are never sent to or stored on our servers.</span>
+            </div>
+            <div class="summary-item">
+              <strong>No Ads or Tracking</strong>
+              <span>No third-party ad networks, no IDFA tracking, and no data selling.</span>
+            </div>
+            <div class="summary-item">
+              <strong>No Camera Recording</strong>
+              <span>Camera access is used solely for live AR Qibla compass overlay.</span>
+            </div>
+          </div>
+
+          <h2>1. Overview</h2>
+          <p>
+            <strong>Tertil Vakit</strong> (Tertil Namaz Vakitleri) for iOS and watchOS is built with privacy as a core principle. You do not need to create an account or provide personally identifiable information such as your name, email address, or phone number to use the app.
+          </p>
+
+          <h2>2. Location Data</h2>
+          <p>
+            To calculate accurate prayer times and Qibla direction for your area, the app may request "While Using the App" location permission (<code>NSLocationWhenInUseUsageDescription</code>), or allow you to manually choose a city/district from the built-in catalog.
+          </p>
+          <ul>
+            <li>Your GPS coordinates are processed strictly on your device for astronomical calculations.</li>
+            <li>Precise location coordinates are <strong>never</strong> transmitted to developer servers or third-party analytics services.</li>
+            <li>Your selected location preference and calculation settings are stored locally on your device (App Group / UserDefaults) to power Widgets and Apple Watch sync.</li>
+          </ul>
+
+          <h2>3. Camera Permission (AR Qibla Compass)</h2>
+          <p>
+            When you choose to use the Augmented Reality (AR) Qibla compass mode, the app requests camera access (<code>NSCameraUsageDescription</code>) solely to display the direction of the Kaaba over the live camera view. No photos or videos are recorded, stored, or shared.
+          </p>
+
+          <h2>4. Notifications and Live Activities</h2>
+          <p>
+            Prayer time notifications, early reminders (15, 30, or 45 minutes prior), and Lock Screen / Dynamic Island Live Activities are scheduled and managed locally on your device. No remote push notification server is used.
+          </p>
+
+          <h2>5. Analytics, Crash Reporting, and Remote Configuration</h2>
+          <p>
+            To maintain app stability, performance, and content accuracy, the app uses Google Firebase services (<strong>Firebase Analytics</strong>, <strong>Firebase Crashlytics</strong>, and <strong>Firebase Remote Config</strong>):
+          </p>
+          <ul>
+            <li><strong>Firebase Analytics:</strong> Collects anonymous, aggregated usage statistics (such as selected theme, calculation method, and screen views) to help improve the app. No personal identifiers or precise GPS coordinates are collected.</li>
+            <li><strong>Firebase Crashlytics:</strong> Collects technical crash reports and operational diagnostics (such as notification scheduling or audio resource loading errors) to help identify and fix bugs.</li>
+            <li><strong>Firebase Remote Config:</strong> Delivers city/district catalog updates, daily spiritual wisdom content, version compatibility checks, and in-app announcements. When offline, the app continues operating seamlessly using local defaults.</li>
+          </ul>
+
+          <h2>6. Feedback and Bug Reports</h2>
+          <p>
+            If you choose to submit feedback via the in-app <em>Bug Report (Bulgu Bildirimi)</em> feature, your device's local mail client opens a draft addressed to <a href="mailto:tertilkuran@gmail.com">tertilkuran@gmail.com</a>. In addition to your message, basic technical diagnostics (device model, iOS version, and calculation method) may be included in the draft. Sending the email is always under your explicit control.
+          </p>
+
+          <h2>7. Advertising and Third-Party Sharing</h2>
+          <p>
+            Tertil Vakit displays no advertisements. We do not sell, rent, or share user data with advertising networks or data brokers.
+          </p>
+
+          <h2>8. Children's Privacy</h2>
+          <p>
+            The app is suitable for all ages and does not knowingly collect personal information from children under 13.
+          </p>
+
+          <h2>9. Changes and Contact</h2>
+          <p>
+            We may update this Privacy Policy from time to time. Any updates will be posted on this page with a revised effective date. For questions or requests regarding privacy, please contact us at:
+          </p>
+          <p>
+            Email: <a href="mailto:tertilkuran@gmail.com">tertilkuran@gmail.com</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Tertil Vakit. Tüm hakları saklıdır.</p>
+      <ul class="footer-links">
+        <li><a href="/">Ana Sayfa</a></li>
+        <li><a href="/privacy">Gizlilik Politikası</a></li>
+        <li><a href="mailto:tertilkuran@gmail.com">Destek</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.lang-btn');
+      const trPanel = document.getElementById('policy-tr');
+      const enPanel = document.getElementById('policy-en');
+
+      function setLanguage(lang) {
+        const isEn = lang === 'en';
+        trPanel.hidden = isEn;
+        enPanel.hidden = !isEn;
+        document.documentElement.lang = isEn ? 'en' : 'tr';
+        document.title = isEn ? 'Privacy Policy | Tertil Vakit' : 'Gizlilik Politikası | Tertil Vakit';
+        buttons.forEach((btn) => {
+          btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang));
+        });
+      }
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+      });
+
+      if (window.location.hash === '#en') {
+        setLanguage('en');
+      }
+    })();
+  </script>
+</body>
+</html>
